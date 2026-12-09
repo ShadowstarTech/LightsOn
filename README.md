@@ -5,9 +5,9 @@
 <h1 align="center">LightsOn</h1>
 
 <p align="center">
-  <a href="https://github.com/ShadowstarIO/LightsOn/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ShadowstarIO/LightsOn?style=flat-square&color=blue"></a>
-  <a href="https://github.com/ShadowstarIO/LightsOn/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ShadowstarIO/LightsOn/total?style=flat-square&color=blue&cacheSeconds=300"></a>
-  <a href="https://github.com/ShadowstarIO/LightsOn/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ShadowstarIO/LightsOn/build.yml?style=flat-square"></a>
+  <a href="https://github.com/ShadowstarTech/LightsOn/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ShadowstarTech/LightsOn?style=flat-square&color=blue"></a>
+  <a href="https://github.com/ShadowstarTech/LightsOn/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ShadowstarTech/LightsOn/total?style=flat-square&color=blue&cacheSeconds=300"></a>
+  <a href="https://github.com/ShadowstarTech/LightsOn/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/ShadowstarTech/LightsOn/build.yml?style=flat-square"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
 </p>
 
@@ -40,13 +40,13 @@ Listings come from [FFXIV Venues](https://ffxivvenues.com/). Occupancy is Lights
 3. Under **Custom Plugin Repositories**, paste:
 
 ```
-https://raw.githubusercontent.com/ShadowstarIO/XIV/main/repo.json
+https://raw.githubusercontent.com/ShadowstarTech/XIV/main/repo.json
 ```
 
 4. Tick **Enabled**, click **+**, then **Save and Close**.
 5. Open `/xlplugins` → **All Plugins**, search **LightsOn**, and install.
 
-The same catalog lists [StatusShift](https://github.com/ShadowstarIO/StatusShift). Do not also add this plugin’s own `repo.json`; the same internal name in two catalogs duplicates the installer row.
+The same catalog lists [StatusShift](https://github.com/XozaShadow/StatusShift). Do not also add this plugin’s own `repo.json`; the same internal name in two catalogs duplicates the installer row.
 
 ## Commands
 

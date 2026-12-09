@@ -6,9 +6,9 @@
     <Name>LightsOn</Name>
     <Punchline>Tired of posted hours and an empty room? See where the lanterns are lit.</Punchline>
     <Description>Occupancy for listed venues and short outdoor scenes. Reports are lanterns lit or wrapped up early, never names or counts. Optional log-book notes while the lanterns are lit.</Description>
-    <RepoUrl>https://github.com/ShadowstarIO/LightsOn</RepoUrl>
-    <PackageProjectUrl>https://github.com/ShadowstarIO/LightsOn</PackageProjectUrl>
-    <IconUrl>https://raw.githubusercontent.com/ShadowstarIO/LightsOn/main/images/icon.png</IconUrl>
+    <RepoUrl>https://github.com/ShadowstarTech/LightsOn</RepoUrl>
+    <PackageProjectUrl>https://github.com/ShadowstarTech/LightsOn</PackageProjectUrl>
+    <IconUrl>https://raw.githubusercontent.com/ShadowstarTech/LightsOn/main/images/icon.png</IconUrl>
     <Tags>venue;roleplay;housing;occupancy</Tags>
     <InternalName>LightsOn</InternalName>
     <ApplicableVersion>any</ApplicableVersion>
